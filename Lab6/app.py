@@ -18,7 +18,8 @@ from google import genai
 # Environment Variables
 # =========================
 
-load_dotenv()
+
+load_dotenv(override=True)
 
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 SECRET_KEY = os.getenv("SECRET_KEY")
